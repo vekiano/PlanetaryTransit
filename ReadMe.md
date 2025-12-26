@@ -1,5 +1,7 @@
 # PlanetaryTransit Engine
 
+![Program Interface](screenshot.jpg)
+
 A high-precision astronomical calculation engine developed in Delphi, designed to compute planetary transits, aspects, ingresses, and stations with rigorous accuracy using the Swiss Ephemeris library.
 
 ## 🚀 Overview
@@ -67,14 +69,23 @@ The project is contained within a single unit (`Unit1.pas`) for portability.
 The output is formatted for high readability and technical verification:
 
 ```text
-DATE/TIME - [PLANETS] - Pos. PLANET 1 - Pos. PLANET 2 - ORB
+DATA/HORA - [PLANETAS] - Pos. PLANET 1 - Pos. PLANET 2 - ORBE
 ------------------------------------------------------------------
 03/01/2025 14:04:27 - [MOON QCX MAR] -  0°59'38" PIS -  0°59'38"r LEO - 0,00001
 06/01/2025 08:12:39 - [MAR -> CAN]   - 29°59'33"r CAN - - 0,00000
 15/01/2025 10:00:00 - [MER STATION Dir] - 12°34'10" CAP - - 0,00000
-'r' Marker: Indicates Retrograde motion at the exact moment of the aspect.Orb: Shows the residual precision of the calculation (aiming for $0.00000$).
-📦 Installation
-Clone this repository.
-Ensure swedll32.dll and the Ephemeris files (*.se1) are in the project directory.
-Note: Without ephemeris files, the DLL will run in Moshier (analytic) mode, which is less precise but functional.Open the project in Delphi 10.x or higher.Build and Run.
-📄 LicenseThis project uses the Swiss Ephemeris. Please refer to Astro.com for licensing details regarding commercial use of the Swiss Ephemeris. This code itself is provided as-is for educational and personal use.
+
+* **'r' Marker:** Indicates Retrograde motion at the exact moment of the aspect.
+* **Orb:** Shows the residual precision of the calculation (aiming for $0.00000$).
+
+## 📦 Installation
+
+1. Clone this repository.
+2. Ensure `swedll32.dll` and the Ephemeris files (`*.se1`) are in the project directory.
+    > **Note:** Without ephemeris files, the DLL will run in Moshier (analytic) mode, which is less precise but functional.
+3. Open the project in **Delphi 10.x** or higher.
+4. Build and Run.
+
+## 📄 License
+
+This project uses the Swiss Ephemeris. Please refer to [Astro.com](https://www.astro.com/swisseph/) for licensing details regarding commercial use of the Swiss Ephemeris. This code itself is provided as-is for educational and personal use.
